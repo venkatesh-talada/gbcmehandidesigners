@@ -110,8 +110,7 @@ textarea {
 }
 
 .site-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 40;
   background: rgba(250, 245, 236, 0.88);
   backdrop-filter: blur(14px);
@@ -945,7 +944,7 @@ textarea {
 
 .review-form-card {
   position: sticky;
-  top: 86px;
+  top: 24px;
   padding: 1.55rem;
   border-radius: var(--radius-lg);
   background: var(--bg-card);

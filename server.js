@@ -35,72 +35,8 @@ function getOrCreateSecret() {
 }
 
 const DEFAULT_SEED_DATA = {
-  works: [
-    {
-      id: 'work-bridal-royal',
-      title: 'Royal Rajasthani Bridal Ensemble',
-      category: 'Bridal',
-      description: 'Full-arm traditional bridal mehandi featuring intricate peacock motifs, lotus domes, and fine jaali latticework stained to a deep maroon.',
-      imageUrl: '/images/work-bridal-full.jpg',
-      createdAt: '2026-11-18T10:30:00.000Z'
-    },
-    {
-      id: 'work-arabic-floral',
-      title: 'Velvet Rose Arabic Trail',
-      category: 'Arabic',
-      description: 'Graceful diagonal floral vine with bold shaded roses, delicate leafy strokes, and airy negative space from wrist to fingertip.',
-      imageUrl: '/images/work-arabic-floral.jpg',
-      createdAt: '2026-11-22T14:15:00.000Z'
-    },
-    {
-      id: 'work-mandala-minimal',
-      title: 'Lotus Bloom Palm Mandala',
-      category: 'Minimalist',
-      description: 'Contemporary geometric lotus mandala centered on the palm, paired with crisp pearl-chain fingertip detailing for engagements.',
-      imageUrl: '/images/work-mandala-minimal.jpg',
-      createdAt: '2026-11-27T09:00:00.000Z'
-    },
-    {
-      id: 'work-festive-sangeet',
-      title: 'Sangeet & Festive Jaali Heritage',
-      category: 'Festive',
-      description: 'Celebratory mehandi weaving arched jharokha domes, dotted pearl borders, and scalloped cuffs tailored for Karwa Chauth & Sangeet nights.',
-      imageUrl: '/images/work-festive-karwachauth.jpg',
-      createdAt: '2026-12-01T16:45:00.000Z'
-    }
-  ],
-  reviews: [
-    {
-      id: 'rev-ananya',
-      clientName: 'Ananya Sharma',
-      occasion: 'Bridal Mehandi',
-      rating: 5,
-      comment: 'My bridal stain turned out unbelievably dark and crisp! Everyone at the wedding kept asking who designed the delicate lotus mandalas.',
-      artistReply: 'Thank you so much, Ananya! Wishing you a lifetime of joy and warmth.',
-      imageUrl: '/images/hero-bridal.jpg',
-      createdAt: '2026-11-20T12:00:00.000Z'
-    },
-    {
-      id: 'rev-meera',
-      clientName: 'Meera Reddy',
-      occasion: 'Engagement',
-      rating: 5,
-      comment: 'So patient, punctual, and hygienic with 100% natural organic henna paste. The Arabic floral trail looked effortless in all our photos.',
-      artistReply: '',
-      imageUrl: '/images/work-arabic-floral.jpg',
-      createdAt: '2026-11-29T18:20:00.000Z'
-    },
-    {
-      id: 'rev-kavya',
-      clientName: 'Kavya Nair',
-      occasion: 'Sangeet Celebration',
-      rating: 5,
-      comment: 'Booked GBC Mehandi Designers for our entire Sangeet bridal party—every guest loved their custom minimalist mandalas!',
-      artistReply: '',
-      imageUrl: '',
-      createdAt: '2026-12-03T11:10:00.000Z'
-    }
-  ]
+  works: [],
+  reviews: []
 };
 
 function ensureDb() {

@@ -333,8 +333,8 @@
   }
 
   function renderHomePreviews() {
-    els.homeWorksCount.textContent = `${state.works.length}+`;
-    els.homeReviewsCount.textContent = `${state.reviews.length}+`;
+    els.homeWorksCount.textContent = state.works.length > 0 ? `${state.works.length}+` : '0';
+    els.homeReviewsCount.textContent = state.reviews.length > 0 ? `${state.reviews.length}+` : '0';
 
     els.homeFeaturedWorks.innerHTML = '';
     const featuredWorks = state.works.slice(0, 4);

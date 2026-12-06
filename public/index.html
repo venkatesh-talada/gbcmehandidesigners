@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GBC Mehandi Designers — Bridal &amp; Artistic Henna Studio</title>
+  <meta
+    name="description"
+    content="GBC Mehandi Designers offers bespoke bridal, Arabic, minimalist, and festive mehandi artistry crafted with 100% organic henna. Book now at 7680044057."
+  />
+  <meta name="theme-color" content="#481a10" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="GBC Mehandi" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Layered Mehandi Artistic Background Canvas -->
+  <div class="mehandi-bg-canvas" aria-hidden="true">
+    <div class="mehandi-lattice-layer"></div>
+    <svg class="bg-mandala bg-mandala-top-left" viewBox="0 0 320 320" fill="none">
+      <g stroke="currentColor" stroke-width="1.15" opacity="0.24">
+        <circle cx="0" cy="0" r="78" />
+        <circle cx="0" cy="0" r="118" stroke-dasharray="4 5" />
+        <circle cx="0" cy="0" r="158" />
+        <circle cx="0" cy="0" r="204" stroke-dasharray="2 6" />
+        <circle cx="0" cy="0" r="248" />
+        <path d="M0,45 C28,55 48,75 45,105 C75,102 95,122 105,150 C135,147 155,167 165,195" />
+        <path d="M45,0 C55,28 75,48 105,45 C102,75 122,95 150,105 C147,135 167,155 195,165" />
+        <path d="M18,75 Q60,60 75,18 Q95,75 140,88 Q90,115 88,140 Q65,98 18,75 Z" />
+        <path d="M40,140 Q105,115 140,40 Q145,112 195,130 Q125,155 130,195 Q95,155 40,140 Z" />
+      </g>
+    </svg>
+    <svg class="bg-mandala bg-mandala-bottom-right" viewBox="0 0 360 360" fill="none">
+      <g stroke="currentColor" stroke-width="1.15" opacity="0.22">
+        <circle cx="360" cy="360" r="90" />
+        <circle cx="360" cy="360" r="136" stroke-dasharray="3 6" />
+        <circle cx="360" cy="360" r="184" />
+        <circle cx="360" cy="360" r="236" stroke-dasharray="5 5" />
+        <circle cx="360" cy="360" r="286" />
+        <path d="M360,260 C320,270 295,295 288,332 C255,328 230,348 220,360" />
+        <path d="M260,360 C270,320 295,295 332,288 C328,255 348,230 360,220" />
+        <path d="M315,215 Q265,245 215,315 Q265,290 295,295 Q290,265 315,215 Z" />
+        <path d="M275,150 Q210,195 150,275 Q215,245 255,255 Q245,215 275,150 Z" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Common Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-lockup" data-nav="home" aria-label="GBC Mehandi Designers Home">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2 3" />
+            <path d="M24 8 C28 15, 34 19, 34 25 C34 31, 29 36, 24 39 C19 36, 14 31, 14 25 C14 19, 20 15, 24 8 Z" stroke="currentColor" stroke-width="1.4" fill="currentColor" fill-opacity="0.1" />
+            <path d="M24 14 C26.5 19, 29.5 22, 29.5 25.5 C29.5 29, 27 32, 24 34 C21 32, 18.5 29, 18.5 25.5 C18.5 22, 21.5 19, 24 14 Z" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="24" cy="25" r="2.2" fill="currentColor" />
+            <circle cx="24" cy="5.5" r="1.4" fill="currentColor" />
+            <circle cx="24" cy="42.5" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">GBC Mehandi</span>
+          <span class="brand-sub">Designers &amp; Bridal Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary pages">
+        <a href="/" class="nav-link is-active" data-nav="home">Home</a>
+        <a href="/works" class="nav-link" data-nav="works">My Works</a>
+        <a href="/reviews" class="nav-link" data-nav="reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:7680044057" class="btn btn-outline btn-sm header-call-btn" title="Call 7680044057">
+          <span class="icon-inline" aria-hidden="true">&#9742;</span>
+          <span>7680044057</span>
+        </a>
+        <button type="button" id="installAppHeaderBtn" class="btn btn-outline btn-sm header-install-btn" title="Download Mobile App" data-install-trigger>
+          <span aria-hidden="true">&#11015;</span>
+          <span class="install-btn-label">Get App</span>
+        </button>
+        <button type="button" id="artistModeBtn" class="btn btn-artist-toggle btn-sm">
+          <span id="artistModeIcon" aria-hidden="true">&#128274;</span>
+          <span id="artistModeLabel">Artist Login</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subtle Mode Banner (Visible Only When Artist Mode Is Active) -->
+  <div id="artistSessionBanner" class="artist-session-banner hidden" role="status">
+    <div class="container artist-banner-inner">
+      <div class="artist-banner-info">
+        <span class="artist-pill">Artist Mode Active</span>
+        <span>You can upload or delete works on <strong>My Works</strong>, and edit or delete client reviews on <strong>Reviews</strong>.</span>
+      </div>
+      <div class="artist-banner-links">
+        <button type="button" class="btn-link-light" data-jump="works">+ Add Work</button>
+        <button type="button" class="btn-link-light" data-jump="reviews">Manage Reviews</button>
+        <button type="button" id="artistLogoutBtn" class="btn btn-sm btn-banner-exit">Exit Artist Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main 3-Page Common Container -->
+  <main id="appMain" class="app-main">
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-view is-active" aria-labelledby="homeHeroTitle">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">100% Organic Henna &bull; Bespoke Bridal &amp; Festive Art</p>
+          <h1 id="homeHeroTitle" class="hero-title">
+            Timeless <em>Mehandi</em> Crafted for Your Most Cherished Moments
+          </h1>
+          <p class="hero-lead">
+            From heirloom Rajasthani bridal storytelling to airy Arabic florals and minimalist mandalas, GBC Mehandi Designers weaves delicate henna artistry that blooms into a rich, unforgettable stain.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="tel:7680044057" class="btn btn-primary">
+              <span>Book Now &bull; 7680044057</span>
+            </a>
+            <a
+              href="https://www.instagram.com/gbcmehandidesigners?jplx=aDFmdDh5ZGJpbm16"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <span>Instagram Gallery</span>
+            </a>
+            <button type="button" class="btn btn-outline" data-install-trigger>
+              <span>&#11015;</span>
+              <span class="install-btn-label">Download Mobile App</span>
+            </button>
+            <button type="button" class="btn btn-ghost" data-jump="works">
+              Explore My Works &rarr;
+            </button>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div class="trust-stat">
+              <strong id="homeWorksCount">4+</strong>
+              <span>Signature Collections</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-stat">
+              <strong id="homeReviewsCount">3+</strong>
+              <span>Happy Client Stories</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-stat">
+              <strong>100% Natural</strong>
+              <span>Sojat Henna &amp; Essential Oils</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="jharokha-frame">
+            <div class="jharokha-ornament-top" aria-hidden="true">
+              <svg viewBox="0 0 220 40" fill="none">
+                <path d="M10 35 Q65 32 110 8 Q155 32 210 35" stroke="currentColor" stroke-width="1.3" />
+                <circle cx="110" cy="8" r="3" fill="currentColor" />
+                <circle cx="65" cy="24" r="1.8" fill="currentColor" />
+                <circle cx="155" cy="24" r="1.8" fill="currentColor" />
+              </svg>
+            </div>
+            <img
+              src="/images/hero-bridal.jpg"
+              alt="Intricate bridal mehandi design by GBC Mehandi Designers"
+              class="hero-image"
+            />
+            <div class="hero-floating-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Now Booking Weddings &amp; Events</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Henna Vine Divider -->
+      <div class="henna-divider container" aria-hidden="true">
+        <svg viewBox="0 0 600 32" fill="none">
+          <line x1="0" y1="16" x2="245" y2="16" stroke="currentColor" stroke-opacity="0.28" />
+          <path d="M260 16 C272 6, 286 6, 300 16 C314 26, 328 26, 340 16" stroke="currentColor" stroke-width="1.3" />
+          <path d="M300 5 C305 11, 309 13, 309 16 C309 19, 305 22, 300 27 C295 22, 291 19, 291 16 C291 13, 295 11, 300 5 Z" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.14" />
+          <circle cx="252" cy="16" r="2" fill="currentColor" />
+          <circle cx="348" cy="16" r="2" fill="currentColor" />
+          <line x1="355" y1="16" x2="600" y2="16" stroke="currentColor" stroke-opacity="0.28" />
+        </svg>
+      </div>
+
+      <!-- Services Section -->
+      <section class="container section-block" aria-labelledby="servicesHeading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Signature Offerings</p>
+            <h2 id="servicesHeading" class="section-title">Artistry Tailored to Every Celebration</h2>
+          </div>
+          <p class="section-desc">
+            Every cone is freshly hand-mixed with pure triple-sifted henna, eucalyptus, and lavender oils for a safe, deep mahogany stain.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-motif" aria-hidden="true">&#10047;</div>
+            <h3>Bridal Heritage Mehandi</h3>
+            <p>Full-arm and feet bridal storytelling featuring lotus domes, peacocks, portrait motifs, and fine jaali filigree.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-motif" aria-hidden="true">&#10049;</div>
+            <h3>Arabic &amp; Floral Trails</h3>
+            <p>Sculpted shaded roses, flowing leafy vines, and bold negative space tailored for engagements and receptions.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-motif" aria-hidden="true">&#10045;</div>
+            <h3>Minimalist Mandalas</h3>
+            <p>Crisp geometric palm lotus centers, delicate finger rings, and modern aesthetic patterns for effortless elegance.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-motif" aria-hidden="true">&#10022;</div>
+            <h3>Sangeet &amp; Festive Groups</h3>
+            <p>Seamless party booking for bridesmaids, family members, Karwa Chauth, Eid, Diwali, and baby showers.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Featured Works Preview -->
+      <section class="container section-block" aria-labelledby="featuredWorksHeading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Curated Portfolio</p>
+            <h2 id="featuredWorksHeading" class="section-title">Recent Mehandi Creations</h2>
+          </div>
+          <button type="button" class="btn btn-outline" data-jump="works">View Full Portfolio &rarr;</button>
+        </div>
+        <div id="homeFeaturedWorks" class="works-preview-grid"></div>
+      </section>
+
+      <!-- Client Love Preview -->
+      <section class="container section-block" aria-labelledby="featuredReviewsHeading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Bridal &amp; Client Words</p>
+            <h2 id="featuredReviewsHeading" class="section-title">Loved by Brides &amp; Guests</h2>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="btn btn-outline" data-jump="reviews">Read All &amp; Leave Review &rarr;</button>
+          </div>
+        </div>
+        <div id="homeFeaturedReviews" class="reviews-preview-grid"></div>
+      </section>
+
+      <!-- Promotional Booking Banner -->
+      <section class="container section-block">
+        <div class="booking-banner">
+          <div class="booking-banner-ornament" aria-hidden="true"></div>
+          <div class="booking-copy">
+            <p class="eyebrow">Reserve Your Celebration Date</p>
+            <h2>Let&rsquo;s Design Something Unforgettable for Your Big Day</h2>
+            <p>
+              Bridal slots fill quickly during wedding season. Call or message directly to discuss custom motifs, trial sessions, and group bookings.
+            </p>
+          </div>
+          <div class="booking-actions">
+            <a href="tel:7680044057" class="btn btn-gold">
+              <span>Call 7680044057</span>
+            </a>
+            <a
+              href="https://wa.me/917680044057?text=Hello%20GBC%20Mehandi%20Designers!%20I%20would%20like%20to%20inquire%20about%20booking%20mehandi."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-banner-light"
+            >
+              <span>WhatsApp Booking</span>
+            </a>
+            <a
+              href="https://www.instagram.com/gbcmehandidesigners?jplx=aDFmdDh5ZGJpbm16"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-banner-light"
+            >
+              <span>@gbcmehandidesigners</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 2: MY WORKS ==================== -->
+    <section id="page-works" class="page-view" aria-labelledby="worksPageTitle">
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <p class="eyebrow">Signature Gallery</p>
+            <h1 id="worksPageTitle" class="page-title">My Mehandi Works</h1>
+            <p class="page-subtitle">
+              Browse original bridal, Arabic, minimalist, and festive designs crafted by GBC Mehandi Designers.
+            </p>
+          </div>
+          <div class="page-banner-cta">
+            <a href="tel:7680044057" class="btn btn-primary btn-sm">Book a Design &bull; 7680044057</a>
+          </div>
+        </div>
+
+        <!-- Artist-Only Add Work Studio Panel -->
+        <div id="artistAddWorkPanel" class="studio-panel hidden">
+          <div class="studio-panel-head">
+            <div>
+              <span class="artist-pill">Artist Studio</span>
+              <h2>Add New Mehandi Work</h2>
+              <p>Upload a photo and description — it appears instantly to every visiting client.</p>
+            </div>
+          </div>
+
+          <form id="addWorkForm" class="studio-form">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="workTitle">Design Title *</label>
+                <input
+                  id="workTitle"
+                  name="title"
+                  type="text"
+                  maxlength="100"
+                  placeholder="e.g., Lotus & Peacock Bridal Full Hand"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="workCategory">Category *</label>
+                <select id="workCategory" name="category">
+                  <option value="Bridal">Bridal</option>
+                  <option value="Arabic">Arabic</option>
+                  <option value="Minimalist">Minimalist</option>
+                  <option value="Festive">Festive</option>
+                  <option value="Engagement">Engagement</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="workDescription">Design Notes</label>
+              <textarea
+                id="workDescription"
+                name="description"
+                rows="3"
+                maxlength="400"
+                placeholder="Describe motifs, stain details, or occasion suitability..."
+              ></textarea>
+            </div>
+
+            <div class="form-upload-row">
+              <div class="form-field">
+                <label for="workImageInput">Design Photograph *</label>
+                <input
+                  id="workImageInput"
+                  name="image"
+                  type="file"
+                  accept="image/jpeg,image/png,image/webp,image/gif"
+                  required
+                />
+                <small class="field-hint">JPG, PNG, or WEBP up to 8 MB.</small>
+              </div>
+              <div id="workImagePreviewWrap" class="upload-preview hidden">
+                <img id="workImagePreview" alt="Selected design preview" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="addWorkSubmitBtn" class="btn btn-primary">
+                Publish Work to Gallery
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Category Filter Bar (Shared by Client & Artist) -->
+        <div class="filter-bar" role="tablist" aria-label="Filter works by style">
+          <button type="button" class="filter-chip is-active" data-category="All">All Works</button>
+          <button type="button" class="filter-chip" data-category="Bridal">Bridal</button>
+          <button type="button" class="filter-chip" data-category="Arabic">Arabic</button>
+          <button type="button" class="filter-chip" data-category="Minimalist">Minimalist</button>
+          <button type="button" class="filter-chip" data-category="Festive">Festive</button>
+          <button type="button" class="filter-chip" data-category="Engagement">Engagement</button>
+        </div>
+
+        <div id="worksGalleryGrid" class="works-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: REVIEWS ==================== -->
+    <section id="page-reviews" class="page-view" aria-labelledby="reviewsPageTitle">
+      <div class="container">
+        <div class="page-banner">
+          <div>
+            <p class="eyebrow">Client Experiences</p>
+            <h1 id="reviewsPageTitle" class="page-title">Client Reviews &amp; Stain Photos</h1>
+            <p class="page-subtitle">
+              Real feedback and hand photos shared by our brides and clients. No login needed to share your experience!
+            </p>
+          </div>
+          <div id="reviewsStatsBox" class="reviews-summary-pill">
+            <span class="rating-star">&#9733;</span>
+            <strong id="avgRatingText">5.0</strong>
+            <span id="totalReviewsText">(0 reviews)</span>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <!-- Client Review Submission Form (No Login Needed) -->
+          <aside class="review-form-card">
+            <div class="review-form-head">
+              <p class="eyebrow">Share Your Stain &amp; Story</p>
+              <h2>Leave a Client Review</h2>
+              <p>Just enter your name and words — no account or login required.</p>
+            </div>
+
+            <form id="clientReviewForm" class="studio-form">
+              <div class="form-field">
+                <label for="reviewClientName">Your Name *</label>
+                <input
+                  id="reviewClientName"
+                  name="clientName"
+                  type="text"
+                  maxlength="80"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="reviewOccasion">Occasion</label>
+                  <select id="reviewOccasion" name="occasion">
+                    <option value="Bridal Mehandi">Bridal Mehandi</option>
+                    <option value="Engagement">Engagement</option>
+                    <option value="Sangeet Celebration">Sangeet Celebration</option>
+                    <option value="Festive Mehandi">Festive Mehandi</option>
+                    <option value="Custom Mehandi">Custom Mehandi</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="reviewRating">Rating</label>
+                  <select id="reviewRating" name="rating">
+                    <option value="5">&#9733;&#9733;&#9733;&#9733;&#9733; (5/5)</option>
+                    <option value="4">&#9733;&#9733;&#9733;&#9733; (4/5)</option>
+                    <option value="3">&#9733;&#9733;&#9733; (3/5)</option>
+                    <option value="2">&#9733;&#9733; (2/5)</option>
+                    <option value="1">&#9733; (1/5)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="reviewComment">Your Review *</label>
+                <textarea
+                  id="reviewComment"
+                  name="comment"
+                  rows="4"
+                  maxlength="600"
+                  placeholder="How did you love the design, stain color, and experience?"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-field">
+                <label for="reviewImageInput">Upload Your Mehandi Photo (Optional)</label>
+                <input
+                  id="reviewImageInput"
+                  name="image"
+                  type="file"
+                  accept="image/jpeg,image/png,image/webp,image/gif"
+                />
+                <small class="field-hint">Share your hand design or dark stain photo (up to 8 MB).</small>
+              </div>
+
+              <div id="reviewImagePreviewWrap" class="upload-preview hidden">
+                <img id="reviewImagePreview" alt="Selected review photo preview" />
+              </div>
+
+              <button type="submit" id="reviewSubmitBtn" class="btn btn-primary btn-block">
+                Post My Review
+              </button>
+            </form>
+          </aside>
+
+          <!-- Shared Reviews Feed (Clients Watch; Artist Can Watch, Edit & Delete) -->
+          <div class="reviews-feed-wrap">
+            <div id="reviewsFeed" class="reviews-feed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Common Footer Across All 3 Pages -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>GBC Mehandi Designers</h3>
+        <p>
+          Bespoke bridal, Arabic, minimalist, and festive henna artistry crafted with natural organic cones and timeless precision.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/" data-nav="home">Home</a></li>
+          <li><a href="/works" data-nav="works">My Works</a></li>
+          <li><a href="/reviews" data-nav="reviews">Client Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Book Your Mehandi</h4>
+        <ul>
+          <li>
+            <a href="tel:7680044057">Phone: <strong>7680044057</strong></a>
+          </li>
+          <li>
+            <a
+              href="https://wa.me/917680044057?text=Hello%20GBC%20Mehandi%20Designers!%20I%20would%20like%20to%20book%20a%20mehandi%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp: +91 7680044057
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/gbcmehandidesigners?jplx=aDFmdDh5ZGJpbm16"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram: @gbcmehandidesigners
+            </a>
+          </li>
+          <li>
+            <button type="button" class="footer-install-link" data-install-trigger>
+              Download Mobile App
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 GBC Mehandi Designers. Crafted with love &amp; organic henna.</span>
+      <button type="button" id="footerArtistBtn" class="footer-artist-link">Artist Portal</button>
+    </div>
+  </footer>
+
+  <!-- Artist Passcode Modal -->
+  <div id="artistLoginModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="artistLoginTitle">
+    <div class="modal-card modal-sm">
+      <button type="button" class="modal-close" data-close-modal="artistLoginModal" aria-label="Close">&times;</button>
+      <p class="eyebrow">Authorized Access Only</p>
+      <h2 id="artistLoginTitle">Artist Studio Login</h2>
+      <p class="modal-desc">
+        Enter your artist password to unlock adding/deleting works and editing/deleting client reviews.
+      </p>
+      <form id="artistLoginForm" class="studio-form">
+        <div class="form-field">
+          <label for="artistPinInput">Artist Password</label>
+          <input
+            id="artistPinInput"
+            type="password"
+            autocomplete="current-password"
+            placeholder="Enter artist password"
+            required
+          />
+        </div>
+        <p id="artistLoginError" class="form-error hidden"></p>
+        <button type="submit" class="btn btn-primary btn-block">Unlock Artist Mode</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Artist Edit Review Modal -->
+  <div id="editReviewModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editReviewTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="editReviewModal" aria-label="Close">&times;</button>
+      <p class="eyebrow">Artist Review Editor</p>
+      <h2 id="editReviewTitle">Edit Client Review</h2>
+      <form id="editReviewForm" class="studio-form">
+        <input type="hidden" id="editReviewId" />
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="editReviewName">Client Name *</label>
+            <input id="editReviewName" type="text" maxlength="80" required />
+          </div>
+          <div class="form-field">
+            <label for="editReviewOccasion">Occasion</label>
+            <input id="editReviewOccasion" type="text" maxlength="60" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="editReviewRating">Rating</label>
+          <select id="editReviewRating">
+            <option value="5">5 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="3">3 Stars</option>
+            <option value="2">2 Stars</option>
+            <option value="1">1 Star</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="editReviewComment">Review Comment *</label>
+          <textarea id="editReviewComment" rows="4" maxlength="600" required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="editArtistReply">Artist Reply (Optional)</label>
+          <textarea
+            id="editArtistReply"
+            rows="2"
+            maxlength="400"
+            placeholder="Write a warm thank-you note from GBC Mehandi Designers..."
+          ></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal="editReviewModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Review Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Viewing Designs & Review Photos -->
+  <div id="lightboxModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-card modal-lightbox">
+      <button type="button" class="modal-close" data-close-modal="lightboxModal" aria-label="Close">&times;</button>
+      <div class="lightbox-grid">
+        <div class="lightbox-media">
+          <img id="lightboxImage" alt="" />
+        </div>
+        <div class="lightbox-body">
+          <span id="lightboxBadge" class="work-category-badge"></span>
+          <h2 id="lightboxTitle"></h2>
+          <p id="lightboxDesc" class="lightbox-desc"></p>
+          <div class="lightbox-booking">
+            <p class="lightbox-book-label">Love this look for your occasion?</p>
+            <a href="tel:7680044057" class="btn btn-primary btn-sm">Call 7680044057</a>
+            <a
+              href="https://www.instagram.com/gbcmehandidesigners?jplx=aDFmdDh5ZGJpbm16"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm"
+            >
+              DM on Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile App Install Guide Modal -->
+  <div id="installAppModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installAppTitle">
+    <div class="modal-card modal-sm">
+      <button type="button" class="modal-close" data-close-modal="installAppModal" aria-label="Close">&times;</button>
+      <div class="install-modal-head">
+        <img src="/icons/icon-192.png" alt="GBC Mehandi App Icon" class="install-app-icon" />
+        <div>
+          <p class="eyebrow">Mobile App Experience</p>
+          <h2 id="installAppTitle">Install GBC Mehandi App</h2>
+        </div>
+      </div>
+      <p class="modal-desc">
+        Save GBC Mehandi Designers directly to your phone&rsquo;s home screen for fast one-tap portfolio browsing, instant booking, and quick review sharing.
+      </p>
+
+      <div id="nativeInstallSection" class="install-native-box hidden">
+        <button type="button" id="nativeInstallNowBtn" class="btn btn-primary btn-block">
+          Install App on This Device
+        </button>
+      </div>
+
+      <div class="install-steps-list">
+        <div class="install-step-card">
+          <h3>Android (Chrome / Edge / Samsung)</h3>
+          <ol>
+            <li>Tap the browser menu <strong>&#8942;</strong> in the top-right corner.</li>
+            <li>Select <strong>&ldquo;Install app&rdquo;</strong> or <strong>&ldquo;Add to Home screen&rdquo;</strong> and confirm.</li>
+          </ol>
+        </div>
+        <div class="install-step-card">
+          <h3>iPhone &amp; iPad (Safari)</h3>
+          <ol>
+            <li>Tap the <strong>Share</strong> button (square with up arrow) at the bottom of Safari.</li>
+            <li>Scroll down and tap <strong>&ldquo;Add to Home Screen&rdquo;</strong>, then tap <strong>Add</strong>.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

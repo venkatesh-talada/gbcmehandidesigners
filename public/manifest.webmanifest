@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "GBC Mehandi Designers",
+  "short_name": "GBC Mehandi",
+  "description": "Bridal, Arabic, minimalist, and festive mehandi artistry by GBC Mehandi Designers. Book at 7680044057.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#481a10",
+  "background_color": "#faf5ec",
+  "categories": ["lifestyle", "beauty", "shopping"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

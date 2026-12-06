@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: gbc-mehandi-designers
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data/gbc-mehandi
+      - key: ARTIST_PIN
+        value: Govardhini.4@
+    disk:
+      name: gbc-mehandi-storage
+      mountPath: /var/data/gbc-mehandi
+      sizeGB: 1

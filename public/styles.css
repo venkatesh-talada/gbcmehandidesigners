@@ -29,11 +29,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  max-width: 100%;
   font-family: var(--font-sans);
   color: var(--ink);
   background-color: var(--bg-ivory);
@@ -41,7 +44,7 @@ body {
     radial-gradient(circle at 12% 8%, rgba(196, 149, 59, 0.13), transparent 42%),
     radial-gradient(circle at 88% 85%, rgba(110, 43, 27, 0.11), transparent 45%);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 
@@ -635,7 +638,7 @@ textarea {
 .works-preview-grid,
 .works-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
   gap: 1.35rem;
 }
 
@@ -841,18 +844,24 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .form-row-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.95rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .form-field {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .form-field label {
@@ -863,15 +872,23 @@ textarea {
 
 .form-field input[type='text'],
 .form-field input[type='password'],
+.form-field input[type='file'],
 .form-field select,
 .form-field textarea {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 0.7rem 0.9rem;
   border-radius: var(--radius-sm);
   border: 1px solid rgba(110, 43, 27, 0.24);
   background: #fffdf9;
   font-size: 0.93rem;
   transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.form-field input[type='file'] {
+  padding: 0.55rem 0.7rem;
+  overflow: hidden;
 }
 
 .form-field input:focus,
@@ -937,9 +954,14 @@ textarea {
 
 .reviews-layout {
   display: grid;
-  grid-template-columns: 380px 1fr;
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
   gap: 1.8rem;
   align-items: start;
+}
+
+.reviews-layout > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .review-form-card {
@@ -950,6 +972,8 @@ textarea {
   background: var(--bg-card);
   border: 1px solid var(--border-gold);
   box-shadow: var(--shadow-warm);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .review-form-head h2 {
@@ -973,7 +997,7 @@ textarea {
 
 .reviews-feed {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1.2rem;
   align-items: start;
 }
@@ -987,10 +1011,13 @@ textarea {
   background: var(--bg-card);
   border: 1px solid var(--border-ornate);
   box-shadow: var(--shadow-card);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .review-card-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
@@ -1000,6 +1027,7 @@ textarea {
   display: flex;
   align-items: center;
   gap: 0.72rem;
+  min-width: 0;
 }
 
 .review-avatar {
@@ -1038,6 +1066,8 @@ textarea {
   margin: 0;
   font-size: 0.93rem;
   color: var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .review-photo-thumb {
@@ -1066,6 +1096,8 @@ textarea {
   background: rgba(196, 149, 59, 0.12);
   border-left: 3px solid var(--gold);
   font-size: 0.85rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .artist-reply-box strong {
@@ -1429,7 +1461,7 @@ textarea {
   }
 
   .reviews-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .review-form-card {
@@ -1458,9 +1490,34 @@ textarea {
     justify-content: center;
   }
 
+  .header-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
   .services-grid,
   .form-row-2,
   .lightbox-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(1160px, calc(100% - 1.25rem));
+  }
+
+  .main-nav {
+    max-width: 100%;
+  }
+
+  .nav-link {
+    padding: 0.44rem 0.85rem;
+    font-size: 0.85rem;
+  }
+
+  .review-form-card,
+  .review-card {
+    padding: 1.15rem;
   }
 }

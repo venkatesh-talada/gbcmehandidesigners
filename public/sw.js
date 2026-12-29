@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gbc-mehandi-v5';
+const CACHE_NAME = 'gbc-mehandi-v6';
 const APP_SHELL_URLS = [
   '/',
   '/works',

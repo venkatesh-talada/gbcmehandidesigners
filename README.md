@@ -34,18 +34,14 @@ $env:ARTIST_PIN="your-secret-password"
 npm start
 ```
 
-## Deploy to Production (with Persistent Image Storage & HTTPS)
+## Deploy to Vercel (Free Hobby Plan with Vercel Blob)
 
-Because the app stores uploaded mehandi photos and client reviews on disk (`DATA_DIR`), deploy it to a Node.js host with a persistent disk/volume (which also provides HTTPS automatically so mobile PWA installation works):
+This project is configured for **Vercel** (`vercel.json` + Express + `@vercel/blob`):
 
-### Option A: Railway (Recommended — supports persistent volumes & instant HTTPS)
-1. Install or connect Railway (or push this folder to a GitHub repository and create a new Railway project from the repo).
-2. Add a **Volume** mounted at `/data` and set environment variable `DATA_DIR=/data`.
-3. Optionally set `ARTIST_PIN=Govardhini.4@` and `SESSION_SECRET=<random-string>`.
-4. Railway runs `npm start` automatically and gives you an `https://...` URL ready for clients and mobile app installation.
-
-### Option B: Render (via `render.yaml`)
-1. Push this project to GitHub (using `.gitignore`).
-2. In Render, choose **New + -> Blueprint** and select your repository.
-3. `render.yaml` configures `npm install`, `npm start`, `/health`, `ARTIST_PIN`, and a persistent disk at `/var/data/gbc-mehandi`.
+1. Connect the GitHub repository to Vercel (Express framework preset is auto-detected, serving static files from `public/` and routing `/works` and `/reviews` via `vercel.json`).
+2. Create and connect a **Vercel Blob** store (`BLOB_READ_WRITE_TOKEN`) in **Storage** so uploaded mehandi designs and client reviews persist across deployments.
+3. Set environment variables in Vercel Project Settings:
+   - `ARTIST_PIN=Govardhini.4@`
+   - `SESSION_SECRET=<random-hex-string>`
+4. Deploy — Vercel provides an `https://*.vercel.app` URL with automatic HTTPS for mobile PWA installation.
 

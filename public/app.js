@@ -416,9 +416,48 @@
     const res = await fetch(url, options);
     const data = await res.json().catch(() => ({}));
     if (!res.ok) {
-      throw new Error(data.error || 'Request failed.');
+      if (res.status === 413) {
+        throw new Error('Image file is too large. Please pick a smaller photo.');
+      }
+      throw new Error(data.error || `Request failed (${res.status}).`);
     }
     return data;
+  }
+
+  async function compressImageForUpload(file, maxDimension = 1600, quality = 0.84) {
+    if (!file || !file.type || !file.type.startsWith('image/') || file.type === 'image/gif') {
+      return file;
+    }
+    // Keep small files unchanged unless huge
+    if (file.size <= 1.2 * 1024 * 1024) {
+      return file;
+    }
+    try {
+      const bitmap = await createImageBitmap(file);
+      let { width, height } = bitmap;
+      if (width > maxDimension || height > maxDimension) {
+        const scale = Math.min(maxDimension / width, maxDimension / height);
+        width = Math.max(1, Math.round(width * scale));
+        height = Math.max(1, Math.round(height * scale));
+      }
+      const canvas = document.createElement('canvas');
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(bitmap, 0, 0, width, height);
+      bitmap.close();
+
+      const blob = await new Promise((resolve) =>
+        canvas.toBlob(resolve, 'image/jpeg', quality)
+      );
+      if (!blob || blob.size >= file.size) {
+        return file;
+      }
+      const baseName = (file.name || 'photo').replace(/\.[^.]+$/, '');
+      return new File([blob], `${baseName}.jpg`, { type: 'image/jpeg' });
+    } catch {
+      return file;
+    }
   }
 
   async function loadInitialData() {
@@ -495,6 +534,11 @@
     els.addWorkSubmitBtn.textContent = 'Publishing...';
 
     try {
+      const rawFile = els.workImageInput.files?.[0];
+      if (rawFile) {
+        const optimized = await compressImageForUpload(rawFile);
+        formData.set('image', optimized, optimized.name || 'design.jpg');
+      }
       const { work } = await apiJson('/api/works', {
         method: 'POST',
         body: formData
@@ -532,6 +576,11 @@
     els.reviewSubmitBtn.textContent = 'Posting Review...';
 
     try {
+      const rawFile = els.reviewImageInput.files?.[0];
+      if (rawFile) {
+        const optimized = await compressImageForUpload(rawFile);
+        formData.set('image', optimized, optimized.name || 'review.jpg');
+      }
       const { review } = await apiJson('/api/reviews', {
         method: 'POST',
         body: formData

@@ -594,11 +594,20 @@ app.get('/health', (_req, res) => {
   res.json({ ok: true, storage: USE_BLOB ? 'vercel-blob' : 'local-fs' });
 });
 
-if (!IS_VERCEL) {
-  app.get(['/', '/works', '/reviews'], (_req, res) => {
-    res.sendFile(path.join(PUBLIC_DIR, 'index.html'));
-  });
-}
+const INDEX_HTML_PATH = path.join(PUBLIC_DIR, 'index.html');
+app.get(['/', '/works', '/reviews'], async (req, res, next) => {
+  try {
+    if (fs.existsSync(INDEX_HTML_PATH)) {
+      return res.sendFile(INDEX_HTML_PATH);
+    }
+    const proto = req.headers['x-forwarded-proto'] || 'https';
+    const cdnRes = await fetch(`${proto}://${req.headers.host}/index.html`);
+    const html = await cdnRes.text();
+    res.status(cdnRes.status).type('text/html; charset=utf-8').send(html);
+  } catch (err) {
+    next(err);
+  }
+});
 
 // Error handler
 app.use((err, _req, res, _next) => {
